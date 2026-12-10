@@ -103,6 +103,9 @@ SELECT id, username FROM users WHERE username = '' OR 1=1 --' AND password = 'x'
 - `' OR 1=1` делает условие всегда истинным.
 - `--` комментирует остаток запроса (проверку пароля).
 
+<img width="441" height="348" alt="image" src="https://github.com/user-attachments/assets/49b7ada4-1982-495f-96e7-22dc0e62ceff" />
+
+
 Возвращается первая запись из `users` (это `admin`). Приложение ставит
 `session["is_admin"] = True` и редиректит на `/admin` — обход аутентификации
 без знания пароля.
@@ -123,6 +126,12 @@ SELECT id, username FROM users WHERE username = '' OR 1=1 --' AND password = 'x'
 ```
 http://127.0.0.1:5000/?q=<script>alert(1)</script>
 ```
+
+<img width="797" height="216" alt="image" src="https://github.com/user-attachments/assets/e4ba5bc0-65f7-4604-9cfe-8a78b66587f7" />
+
+<img width="615" height="192" alt="image" src="https://github.com/user-attachments/assets/47871848-adb8-4349-b955-1446b9e8e8b3" />
+
+
 
 Скрипт исполняется в браузере жертвы. Это **reflected** XSS: payload не
 сохраняется в БД, а доставляется через URL и срабатывает при открытии
