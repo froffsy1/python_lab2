@@ -160,6 +160,9 @@ python scaner.py
 
 На исправленной версии — сообщения `[-] ... не обнаружен(а)`.
 
+<img width="490" height="166" alt="image" src="https://github.com/user-attachments/assets/e3be36dc-02b9-44be-8b85-badac0114e47" />
+
+
 ## Ручная эксплуатация
 
 ### SQLi — вход в админку без пароля
